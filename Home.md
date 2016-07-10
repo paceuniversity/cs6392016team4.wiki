@@ -1,5 +1,5 @@
 # Idea Proposal & Research
-Please see the following [link](https://github.com/paceuniversity/cs6392016team4/blob/master/pharmacyMapPrototype2.apk?raw=true) for an apk.
+Please see the following [link](https://github.com/paceuniversity/cs6392016team4/blob/master/pharmacyMapPrototype3.apk?raw=true) for an apk.
 ## What is/are the problem/s you want to solve? Please provide background based on research. 
 
 In case of emergency user can ask his doctor to send the prescription to the nearby pharmacy where he will be present during next few hours.  As we see there are very few pharmacy stores that we come across, but with the help of this application users can be aware of all the stores around them that they were not even aware of.
