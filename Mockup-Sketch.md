@@ -1,0 +1,1 @@
+![Sketch](https://raw.githubusercontent.com/paceuniversity/cs6392016team4/master/sketch.jpg)
