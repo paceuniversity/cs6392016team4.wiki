@@ -1,6 +1,7 @@
 ## PharmacyMap
 PharmacyMap is an app that displays pharmacies in your zipcode.
-![](https://github.com/paceuniversity/cs6392016team4/raw/master/logo_small.jpg)
+
+![Logo](https://raw.githubusercontent.com/paceuniversity/cs6392016team4/master/logo_small.jpg)
 
 A link to the apk is [here](https://github.com/paceuniversity/cs6392016team4/blob/master/pharmacyMapPrototype4.apk?raw=true).
 
